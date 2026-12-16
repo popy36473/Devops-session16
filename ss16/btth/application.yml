@@ -1,0 +1,6 @@
+spring:
+  profiles:
+    active: prod
+
+service:
+  name: quickbite-order-service

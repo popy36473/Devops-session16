@@ -1,0 +1,3 @@
+# Cau hinh chung cua ung dung.
+# Khong khai bao logging.level tai day.
+# Giu cac cau hinh chung khac cua project (server.port, spring.datasource, ...)
